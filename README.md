@@ -1,17 +1,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=A30D22&height=220&section=header&text=SANTIAGO&fontSize=65&fontColor=FFFFFF&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Backend%20%26%20AI&descSize=18&descAlignY=65"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF354B&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Backend+%26+API+Development;Artificial+Intelligence;Building+Intelligent+Solutions" alt="Typing SVG"/>
-
 </div>
 
 <div align="center">
 
 <img src="./github-banner.png" width="100%" alt="Santiago - Full Stack Developer"/>
 
-**Backend Development · Artificial Intelligence · Automation**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF354B&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Backend+%26+API+Development;Artificial+Intelligence;Building+Intelligent+Solutions" alt="Typing SVG"/>
+
 
 </div>
 

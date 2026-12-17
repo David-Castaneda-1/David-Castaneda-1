@@ -62,32 +62,20 @@ Desarrollador Full Stack con enfoque en Backend, Inteligencia Artificial y autom
 
 ## 🚀 Development Focus
 
-| Area | Focus |
-|:---|:---|
-| ⚙️ Backend | REST APIs & Microservices |
-| 🤖 Artificial Intelligence | LLM Integration & AI Assistants |
-| 📄 Automation | Intelligent Document Processing |
-| ☁️ Cloud | Azure & Containerization |
-| 🗃️ Databases | SQL & Database Optimization |
+![Development Focus](./development-focus.png)
 
 ---
 
 ## 🎯 Learning Roadmap 2027
 
-- [ ] Retrieval-Augmented Generation (RAG)
-- [ ] Embeddings & Semantic Search
-- [ ] Vector Databases
-- [ ] AI Agents
-- [ ] Advanced Software Architecture
+![Learning Roadmap](./learning-roadmap.png)
 
 ---
 
 <div align="center">
 
-### 💻 Code. Learn. Build. Repeat.
+### CODE. LEARN. BUILD. REPEAT.
 
-*"Always looking for better ways to build software."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=A30D22&height=120&section=footer"/>
+**Turning ideas into intelligent solutions.**
 
 </div>

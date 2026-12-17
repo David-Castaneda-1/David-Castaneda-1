@@ -1,24 +1,3 @@
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="./profile-assets/github-snake.svg" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🌐 3D Contribution Calendar
-
-<div align="center">
-
-<img width="100%" src="./profile-3d-contrib/profile-red.svg" alt="3D Contributions"/>
-
-</div>
-
----
 <div align="center">
 
 </div>
@@ -94,7 +73,6 @@ Desarrollador Full Stack con enfoque en Backend, Inteligencia Artificial y autom
 
 <div align="center">
 
-### CODE. LEARN. BUILD. REPEAT.
 
 **Turning ideas into intelligent solutions.**
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=A30D22&height=120&section=footer"/>

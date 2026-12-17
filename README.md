@@ -7,6 +7,14 @@
 
 </div>
 
+<div align="center">
+
+<img src="./github-banner.png" width="100%" alt="Santiago - Full Stack Developer"/>
+
+**Backend Development · Artificial Intelligence · Automation**
+
+</div>
+
 ## 👨‍💻 About Me
 
 Desarrollador Full Stack con enfoque en Backend, Inteligencia Artificial y automatización de procesos.

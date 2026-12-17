@@ -1,4 +1,24 @@
+---
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="./profile-assets/github-snake.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🌐 3D Contribution Calendar
+
+<div align="center">
+
+<img width="100%" src="./profile-3d-contrib/profile-red.svg" alt="3D Contributions"/>
+
+</div>
+
+---
 <div align="center">
 
 </div>
